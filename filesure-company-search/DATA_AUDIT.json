@@ -1,0 +1,52 @@
+{
+  "records": 600,
+  "columns": [
+    "company_number",
+    "name",
+    "old_name",
+    "state",
+    "incorporated",
+    "status",
+    "paid_up_capital_inr"
+  ],
+  "missing_by_column": {
+    "company_number": 0,
+    "name": 0,
+    "old_name": 510,
+    "state": 0,
+    "incorporated": 0,
+    "status": 0,
+    "paid_up_capital_inr": 0
+  },
+  "duplicate_complete_rows": 0,
+  "duplicate_company_numbers": 0,
+  "duplicate_current_names": 176,
+  "unique_current_names": 424,
+  "old_name_present": 90,
+  "states": {
+    "Delhi": 70,
+    "Gujarat": 67,
+    "Karnataka": 62,
+    "Kerala": 52,
+    "Maharashtra": 60,
+    "Rajasthan": 65,
+    "Tamil Nadu": 52,
+    "Telangana": 45,
+    "Uttar Pradesh": 70,
+    "West Bengal": 57
+  },
+  "statuses": {
+    "Active": 339,
+    "Amalgamated": 91,
+    "Strike Off": 85,
+    "Under Liquidation": 85
+  },
+  "incorporation_date_range": [
+    "1985-01-05",
+    "2024-12-17"
+  ],
+  "paid_up_capital_range_inr": [
+    200000,
+    49900000
+  ]
+}
